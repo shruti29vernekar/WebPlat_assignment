@@ -1,0 +1,30 @@
+<div class="login-wrapper">
+  <div class="login-card">
+    
+
+    <h2>WELCOME BACK</h2>
+    <p>Please login to your account</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="submit()">
+
+    <input type="text" placeholder="Username" formControlName="username">
+    <div *ngIf="loginForm.controls['username'].touched && loginForm.controls['username'].invalid">
+       Username required
+    </div>
+
+    <input type="password" placeholder="Password" formControlName="password">
+    <div *ngIf="loginForm.controls['password'].touched && loginForm.controls['password'].invalid">
+        Password required
+     </div>
+
+      <div class="options">
+        <label><input type="checkbox"> Remember Me</label>
+        <a>Forgot password?</a>
+      </div>
+
+      <button type="submit">LOGIN</button>
+    </form>
+
+    <p class="signup">Don't have an account? <span>Sign up</span></p>
+  </div>
+</div>

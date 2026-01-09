@@ -1,0 +1,39 @@
+<div class="dashboard">
+
+  <main class="content">
+    <h2>Dashboard</h2>
+
+    <div class="profile-card">
+      <div class="info">
+        <h2>WELCOME, {{ user?.firstName }} {{ user?.lastName }} !</h2>
+        <div class="info-grid">
+          <div>
+            <label>Username</label>
+            <p>{{ user?.username }}</p>
+          </div>
+
+          <div>
+            <label>E-mail</label>
+            <p>{{ user?.email }}</p>
+          </div>
+
+          <div>
+            <label>Phone</label>
+            <p>{{ user?.phone }}</p>
+          </div>
+
+          <div>
+            <label>Company</label>
+            <p>{{ user?.company?.name }}</p>
+          </div>
+
+
+        </div>
+      </div>
+
+
+
+      <img src="https://randomuser.me/api/portraits/women/44.jpg">
+    </div>
+  </main>
+</div>

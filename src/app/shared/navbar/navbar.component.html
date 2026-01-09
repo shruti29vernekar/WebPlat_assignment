@@ -1,0 +1,41 @@
+<nav *ngIf="authService.isLoggedIn()">
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+      <ul class="menu">
+        <li routerLink="/profile" routerLinkActive="active">
+          Dashboard
+        </li>
+        <li routerLink="/users" routerLinkActive="active">
+          User Page
+        </li>
+        <li routerLink="/products" routerLinkActive="active">
+          Product Page
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <p>⚙ Setting</p>
+        <p>❓ Help</p>
+        <p (click)="openLogout()">⎋ Logout</p>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main">
+
+      <header class="navbar">
+        <h3>{{ pageTitle }}</h3>
+      </header>
+
+      <div class="content">
+        <router-outlet></router-outlet>
+      </div>
+
+    </div>
+  </div>
+  <app-logout-modal *ngIf="showLogoutModal"></app-logout-modal>
+</nav>

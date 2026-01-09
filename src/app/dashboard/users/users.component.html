@@ -1,0 +1,66 @@
+<div class="page-wrapper">
+
+  <!-- Card -->
+  <div class="card">
+
+    <div class="card-header">
+      <h3>User Table</h3>
+
+      <!-- Search -->
+      <input type="text" placeholder="Search by name..." [(ngModel)]="searchText" (input)="searchUser()"
+        class="search-input" />
+    </div>
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>First name</th>
+          <th>Last Name</th>
+          <th>Gender</th>
+          <th>Email Id</th>
+          <th>Phone Number</th>
+          <th>Birth date</th>
+          <th>Image</th>
+          <th>Edit</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let user of filteredUsers; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ user.firstName }}</td>
+          <td>{{ user.lastName }}</td>
+          <td>{{ user.gender }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.phone }}</td>
+          <td>{{ user.birthDate | date:'dd/MM/yyyy' }}</td>
+
+          <td>
+            <button class="edit-btn">Edit</button>
+          </td>
+
+          <td>
+            <a class="view-link">View Details</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button (click)="changePage(currentPage - 1)" [disabled]="currentPage === 1">
+      Prev
+    </button>
+
+    <span>Page {{ currentPage }} of {{ totalPages }}</span>
+
+    <button (click)="changePage(currentPage + 1)" [disabled]="currentPage === totalPages">
+      Next
+    </button>
+  </div>
+</div>

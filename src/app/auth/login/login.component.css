@@ -1,0 +1,51 @@
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4fbff;
+}
+
+.login-card {
+  width: 380px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,.1);
+}
+
+.logo {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 12px;
+  margin: 15px 0;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  background: #198bbd;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.signup span {
+  color: red;
+  cursor: pointer;
+}
